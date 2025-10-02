@@ -1,0 +1,52 @@
+https://book.hacktricks.xyz/generic-methodologies-and-resources/pentesting-network
+
+keys=network penetration testing service and ports
+
+https://www.netsecfocus.com/oscp/2021/05/06/The_Journey_to_Try_Harder-_TJnull-s_Preparation_Guide_for_PEN-200_PWK_OSCP_2.0.html
+https://github.com/Shellshock9001/Tjs-Nulls-OSCP-list-in-order-from-easy-medium-hard-insane-more-challenging-and-alphabetical
+https://github.com/tjnull
+https://rianfriedt.medium.com/oscp-preperation-2024-pwk-v3-pen-200-2023-from-tj-null-7ea8b6a71859
+https://www.youtube.com/@whiteseccybersecurity/videos
+https://www.youtube.com/watch?v=5BXIQaIovI4
+https://www.hackingarticles.in/active-directory-enumeration-rpcclient/
+https://wadcoms.github.io/#+Enumeration+LDAP
+https://klezvirus.github.io/categories/
+https://birkep.github.io/posts/Windows-LPE/
+
+Common Red Team Tools 
+Cobalt Strike – C2 framework for post-exploitation.
+Metasploit – Exploitation framework.
+BloodHound – Active Directory attack path mapping.
+Empire – Post-exploitation framework (PowerShell-based).
+Mimikatz – Credential extraction.
+Responder – LLMNR/NBT-NS poisoning.
+CrackMapExec – Swiss army knife for Active Directory.
+Sliver – Open-source C2 framework.
+Nmap – Recon & scanning.
+Burp Suite – Web app attack tool.
+
+
+🕵️ Recon & OSINT Tools 
+Maltego – Relationship mapping.
+Recon-ng – Web reconnaissance framework.
+theHarvester – Email & domain harvesting.
+Shodan – Internet device search.
+FOCA – Metadata extraction.
+Google Dorks – Search-based recon.
+
+
+ ⚔️ Phishing & Social Engineering 
+GoPhish – Open-source phishing toolkit.
+SET (Social Engineering Toolkit) – Phishing & payload creation.
+Evilginx2 – Phishing with 2FA bypass.
+
+
+ 🛡️ Evasion & Persistence 
+Veil-Framework – AV evasion.
+SharpShooter – Payload generation.
+Obfuscation with PowerShell & VBA scripts
+
+ 🔗 Wireless & Network Attacks 
+Aircrack-ng – WiFi cracking.
+Bettercap – Man-in-the-middle (MITM) framework.
+Wireshark – Packet capture & analysis.
